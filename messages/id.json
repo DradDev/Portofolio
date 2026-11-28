@@ -1,0 +1,91 @@
+{
+  "Metadata": {
+    "title": "Davin Raditya — Portofolio",
+    "description": "Lulusan Teknik Komputer Universitas Diponegoro. Full-stack web developer dengan pengalaman backend, frontend, UI/UX, serta kepemimpinan organisasi."
+  },
+  "Nav": {
+    "home": "BERANDA",
+    "about": "TENTANG",
+    "projects": "PROYEK",
+    "contact": "KONTAK",
+    "theme": "Tema",
+    "language": "Bahasa",
+    "openMenu": "Buka menu navigasi",
+    "closeMenu": "Tutup menu navigasi"
+  },
+  "Home": {
+    "badge": "LULUSAN TEKNIK KOMPUTER · BOGOR, INDONESIA",
+    "greeting": "Halo, saya",
+    "rolePrefix": "Seorang",
+    "role": "Full-Stack Web Developer",
+    "roleSuffix": "yang memadukan kode rapi, UI/UX, dan eksekusi tim.",
+    "summary": "Lulusan Teknik Komputer Universitas Diponegoro (IPK 3.67 / 4.00) dengan pengalaman magang di posisi backend, frontend, dan full-stack, serta aktif memimpin organisasi mahasiswa dan event berskala besar.",
+    "ctaProjects": "Lihat Timeline",
+    "ctaAbout": "Kenali Lebih Lanjut",
+    "ctaGithub": "GitHub",
+    "ctaLinkedin": "LinkedIn",
+    "scrollHint": "GULIR KE BAWAH",
+    "photoSlotHint": "Masukkan path foto di data/profile.ts"
+  },
+  "About": {
+    "storyHeading": "Perjalanan sejauh ini.",
+    "storyLead": "Dari menulis baris kode pertama di Universitas Diponegoro hingga membangun API production, antarmuka web, dan memimpin tim lintas divisi.",
+    "storyHelper": "Klik atau gulir setiap fase perjalanan",
+    "activeChapterLabel": "FASE",
+    "dnaTitle": "DNA di balik cara saya bekerja",
+    "dnaSubtitle": "Perpaduan ketelitian rekayasa perangkat lunak, kepekaan desain, dan kepemimpinan operasional.",
+    "statementEyebrow": "FILOSOFI KERJA",
+    "statementBig": "BANGUN · PIMPIN · WUJUDKAN",
+    "statementQuote": "Perangkat lunak yang baik bukan hanya arsitektur yang rapi di server — melainkan komunikasi yang jelas, antarmuka yang intuitif, dan eksekusi yang dapat diandalkan dari awal hingga akhir.",
+    "certificationsTitle": "Sertifikasi",
+    "certificationsSubtitle": "Pembelajaran berkelanjutan di bidang web engineering, basis data, jaringan, dan kemampuan bahasa.",
+    "credentialsCount": "{count} SERTIFIKAT",
+    "viewCertificate": "Lihat Sertifikat",
+    "verifyCredential": "Verifikasi Kredensial",
+    "closeModal": "Tutup",
+    "certificatePending": "Foto sertifikat belum dimasukkan.",
+    "certificatePendingHint": "Tambahkan path gambar di data/about.ts (// masukan foto sertifikat disini).",
+    "skillsTitle": "Stack Teknis & Operasional",
+    "skillsSubtitle": "Teknologi dan disiplin kerja yang diasah selama magang, proyek kuliah, dan organisasi.",
+    "photoPendingLabel": "Slot Visual",
+    "photoPendingHint": "Masukkan path gambar di data/about.ts"
+  },
+  "Projects": {
+    "eyebrow": "PENGALAMAN & KARYA",
+    "title": "Timeline.",
+    "subtitle": "Kronologi terstruktur dari pengalaman magang software engineering, proyek pribadi/kuliah, hingga pencapaian organisasi.",
+    "filterAll": "Semua",
+    "filterWork": "Magang",
+    "filterProject": "Proyek",
+    "filterOrganization": "Organisasi",
+    "viewGithub": "Kode Sumber",
+    "viewDemo": "Lihat Demo",
+    "linkPending": "Link Belum Diisi",
+    "previewPending": "Slot Preview Proyek",
+    "previewPendingHint": "Masukkan path screenshot di data/projects.ts",
+    "emptyFilter": "Belum ada data pada kategori ini."
+  },
+  "Contact": {
+    "eyebrow": "HUBUNGI SAYA",
+    "title": "Mari berkolaborasi.",
+    "description": "Terbuka untuk peluang kerja di bidang software engineering, kolaborasi pengembangan web, maupun diskusi teknis lainnya.",
+    "emailLabel": "Email",
+    "whatsappLabel": "WhatsApp",
+    "linkedinLabel": "LinkedIn",
+    "githubLabel": "GitHub",
+    "copyEmail": "Salin Email",
+    "copied": "Tersalin!",
+    "notConfigured": "Link kontak belum diisi — perbarui di data/profile.ts",
+    "openLink": "Buka"
+  },
+  "Footer": {
+    "bio": "Davin Raditya — Lulusan Teknik Komputer yang membangun sistem backend yang andal, antarmuka web yang intuitif, dan alur kerja tim yang terstruktur.",
+    "navigationTitle": "Navigasi",
+    "connectTitle": "Terhubung",
+    "detailsTitle": "Lokasi & Status",
+    "location": "Bogor, Indonesia",
+    "availability": "Siap untuk Full-Time / Kolaborasi Proyek",
+    "copyright": "© 2026 Davin Raditya. Hak cipta dilindungi.",
+    "builtWith": "Dibangun dengan Next.js, Tailwind CSS & Motion."
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "Metadata": {
+    "title": "Davin Raditya — Portfolio",
+    "description": "Computer Engineering graduate from Diponegoro University. Full-stack web developer with backend, frontend, UI/UX, and organizational leadership experience."
+  },
+  "Nav": {
+    "home": "HOME",
+    "about": "ABOUT",
+    "projects": "PROJECTS",
+    "contact": "CONTACT",
+    "theme": "Theme",
+    "language": "Language",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu"
+  },
+  "Home": {
+    "badge": "COMPUTER ENGINEERING GRADUATE · BOGOR, INDONESIA",
+    "greeting": "Hi, I'm",
+    "rolePrefix": "A",
+    "role": "Full-Stack Web Developer",
+    "roleSuffix": "bridging clean code, UI/UX, and team execution.",
+    "summary": "Computer Engineering graduate from Diponegoro University (GPA 3.67 / 4.00) with hands-on internship experience across backend, frontend, and full-stack development, alongside leading student organizations and large-scale events.",
+    "ctaProjects": "View Timeline",
+    "ctaAbout": "Explore About",
+    "ctaGithub": "GitHub",
+    "ctaLinkedin": "LinkedIn",
+    "scrollHint": "SCROLL TO EXPLORE",  
+    "photoSlotHint": "Insert portrait path in data/profile.ts"
+  },
+  "About": {
+    "storyHeading": "The story so far.",
+    "storyLead": "From writing my first lines of code at Diponegoro University to shipping production APIs, interfaces, and leading cross-functional campus teams.",
+    "storyHelper": "Click or scroll through each chapter",
+    "activeChapterLabel": "CHAPTER",
+    "dnaTitle": "The DNA inside how I work",
+    "dnaSubtitle": "A blend of engineering rigor, design sensibility, and operational leadership.",
+    "statementEyebrow": "WORK PHILOSOPHY",
+    "statementBig": "BUILD · LEAD · DELIVER",
+    "statementQuote": "Great software isn't just clean architecture on a server — it is clear communication, thoughtful interfaces, and reliable execution from start to finish.",
+    "certificationsTitle": "Certifications",
+    "certificationsSubtitle": "Continuous learning across web engineering, databases, networking, and language proficiency.",
+    "credentialsCount": "{count} CREDENTIALS",
+    "viewCertificate": "View Certificate",
+    "verifyCredential": "Verify Credential",
+    "closeModal": "Close",
+    "certificatePending": "Certificate image has not been added yet.",
+    "certificatePendingHint": "Add the image path in data/about.ts (// masukan foto sertifikat disini).",
+    "skillsTitle": "Technical & Operational Stack",
+    "skillsSubtitle": "Tools and disciplines practiced across internships, academic projects, and organizations.",
+    "photoPendingLabel": "Visual Slot",
+    "photoPendingHint": "Add image path in data/about.ts"
+  },
+  "Projects": {
+    "eyebrow": "EXPERIENCE & WORKS",
+    "title": "Timeline.",
+    "subtitle": "A structured chronology of my software engineering internships, personal/academic projects, and organizational milestones.",
+    "filterAll": "All",
+    "filterWork": "Work",
+    "filterProject": "Projects",
+    "filterOrganization": "Organization",
+    "viewGithub": "Source Code",
+    "viewDemo": "Live Preview",
+    "linkPending": "Link Pending",
+    "previewPending": "Project Preview Slot",
+    "previewPendingHint": "Add screenshot path in data/projects.ts",
+    "emptyFilter": "No items in this category yet."
+  },
+  "Contact": {
+    "eyebrow": "GET IN TOUCH",
+    "title": "Let's work together.",
+    "description": "Open to software engineering opportunities, web development collaborations, and meaningful technical conversations.",
+    "emailLabel": "Email",
+    "whatsappLabel": "WhatsApp",
+    "linkedinLabel": "LinkedIn",
+    "githubLabel": "GitHub",
+    "copyEmail": "Copy Email",
+    "copied": "Copied!",
+    "notConfigured": "Contact link not filled yet — update data/profile.ts",
+    "openLink": "Open"
+  },
+  "Footer": {
+    "bio": "Davin Raditya — Computer Engineering graduate crafting reliable backend systems, intuitive web interfaces, and structured team workflows.",
+    "navigationTitle": "Navigation",
+    "connectTitle": "Connect",
+    "detailsTitle": "Location & Status",
+    "location": "Bogor, Indonesia",
+    "availability": "Available for Full-Time / Project Collaboration",
+    "copyright": "© 2026 Davin Raditya. All rights reserved.",
+    "builtWith": "Built with Next.js, Tailwind CSS & Motion."
+  }
+}
